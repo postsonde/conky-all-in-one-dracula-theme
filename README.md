@@ -22,19 +22,18 @@ This project manages two windows simultaneously: a compact to-do list on the lef
 
 ---
 
-## 🚀 One-Click Installation
+## 🚀 One-Liner Install
 
-This script dynamically adapts to any username on your Linux system.
+Deploy the Conky setup directly via `curl`:
 
-1. Download the `conky-all-in-one-dracula-theme.sh` file from this repository.
-2. Open your terminal in the script's folder and make it executable:
-   ```bash
-   chmod +x conky-all-in-one-dracula-theme.sh
-   ```
-3. Run the installation:
-   ```bash
-   ./conky-all-in-one-dracula-theme.sh
-   ```
+```bash
+curl -fsSL https://github.com/postsonde/conky-all-in-one-dracula-theme/all-in-one-conky-dracula-theme-english.sh | bash
+```
+Starte die Conky Einrichtung sofort via `curl`:
+
+```bash
+curl -fsSL https://github.com/postsonde/conky-all-in-one-dracula-theme/all-in-one-conky-dracula-theme-deutsch.sh | bash
+```
 
 *The script handles everything for you: it clears old session caches, builds both configurations, and registers them into the **KDE Autostart** system so they load automatically every time your computer boots.*
 
