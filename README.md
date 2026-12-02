@@ -37,5 +37,10 @@ curl -fsSL https://github.com/postsonde/conky-all-in-one-dracula-theme/all-in-on
 
 *The script handles everything for you: it clears old session caches, builds both configurations, and registers them into the **KDE Autostart** system so they load automatically every time your computer boots.*
 
+## 📝 License
+
+**GNU General Public License v3.0** (GNU GPLv3) **🄯 All Lights returned** [postsonde](https://github.com/postsonde)
+
+---
 `[Status: Active | postsonde.github.io | License: GNU GPLv3 | Protocol: Simulated Gemini/Web Hybrid]`
 
