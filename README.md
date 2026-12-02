@@ -39,7 +39,7 @@ curl -fsSL https://github.com/postsonde/conky-all-in-one-dracula-theme/all-in-on
 
 ## 📝 License
 
-**GNU General Public License v3.0** (GNU GPLv3) **🄯 All Lights returned** [postsonde](https://github.com/postsonde)
+* [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)  **🄯** ![All Lights returned](https://img.shields.io/badge/All%20Lights%20returned-000000) **©** [postsonde](https://postsonde.github.io)
 
 ---
 `[Status: Active | postsonde.github.io | License: GNU GPLv3 | Simulated Gemini/Web Hybrid]`
