@@ -27,20 +27,21 @@ This project manages two windows simultaneously: a compact to-do list on the lef
 Deploy the Conky setup directly via `curl`:
 
 ```bash
-curl -fsSL https://github.com/postsonde/conky-all-in-one-dracula-theme/all-in-one-conky-dracula-theme-english.sh | bash
+curl -fsSL https://github.com/postsonde/conky-all-in-one-dracula-theme//main/all-in-one-conky-dracula-theme-english.sh | bash
 ```
 Starte die Conky Einrichtung sofort via `curl`:
 
 ```bash
-curl -fsSL https://github.com/postsonde/conky-all-in-one-dracula-theme/all-in-one-conky-dracula-theme-deutsch.sh | bash
+curl -fsSL https://github.com/postsonde/conky-all-in-one-dracula-theme/main/all-in-one-conky-dracula-theme-deutsch.sh | bash
 ```
 
 *The script handles everything for you: it clears old session caches, builds both configurations, and registers them into the **KDE Autostart** system so they load automatically every time your computer boots.*
 
-## 📝 License
+## 📄 License
 
-* [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)  **🄯** ![All Lights returned](https://img.shields.io/badge/All%20Lights%20returned-000000) **©** [postsonde](https://postsonde.github.io)
+* [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)  **🄯** ![All Lights Returned](https://img.shields.io/badge/All%20Lights%20Returned-D4AF37) **©** [postsonde](https://postsonde.github.io)·
 
 ---
-`[Status: Active | postsonde.github.io | License: GNU GPLv3 | Simulated Gemini/Web Hybrid]`
+
+<p align="center"><code>Status: Active | postsonde.github.io | License: GNU GPLv3 | Protocol: Simulated Gemini/Web Hybrid</code></p>
 
