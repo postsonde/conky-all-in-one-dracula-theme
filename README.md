@@ -25,10 +25,16 @@
 
 Deploy the Conky setup directly via `curl`:
 
+![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
+![Shell](https://img.shields.io/badge/Shell-50FA7B)
+
 ```bash
 curl -fsSL https://github.com/postsonde/conky-all-in-one-dracula-theme//main/all-in-one-conky-dracula-theme-english.sh | bash
 ```
 Starte die Conky Einrichtung sofort via `curl`:
+
+![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
+![Shell](https://img.shields.io/badge/Shell-50FA7B)
 
 ```bash
 curl -fsSL https://github.com/postsonde/conky-all-in-one-dracula-theme/main/all-in-one-conky-dracula-theme-deutsch.sh | bash
