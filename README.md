@@ -1,6 +1,6 @@
 # All-in-One Conky Dracula Theme 🧛‍♂️
-
-An extremely elegant, modern, and automated dual-widget setup for **MX Linux KDE**, themed with the world-famous **Dracula color palette**.
+> **⚡ RAW INTERFACE // postsonde·** <br>
+>An extremely elegant, modern, and automated dual-widget setup for **MX Linux KDE**, themed with the world-famous **Dracula color palette**.
 
 This project manages two windows simultaneously: a compact to-do list on the left side of your screen and a comprehensive, slim system monitor on the right side.
 
